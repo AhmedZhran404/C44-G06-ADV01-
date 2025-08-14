@@ -90,6 +90,7 @@
             #endregion
 
 
+
             #region Generic Search - Example 02
             // int[] numbers = { 1, 2, 3, 4, 5, 6, 7 };
             // int index = Helper.LinearSearch(numbers, 4);
